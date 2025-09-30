@@ -1,0 +1,31 @@
+<div class="container">
+  <h1>Angular To-Do List</h1>
+
+  <input [(ngModel)]="newTask" placeholder="Enter a task" />
+  <button (click)="addTask()">Add</button>
+
+  <ul>
+    <li *ngFor="let task of tasks">
+      <div *ngIf="task.editing; else viewMode">
+        <input #editBox [value]="task.description" />
+        <input #editDesc [value]="task.desc" />
+        <button (click)="updateTask(task, editBox.value, editDesc.value)">
+          Save
+        </button>
+        <button (click)="task.editing = false">Cancel</button>
+      </div>
+
+      <ng-template #viewMode>
+        <input
+          type="checkbox"
+          [checked]="task.completed"
+          (change)="toggleComplete(task)"
+        />
+        <span [class.completed]="task.completed">{{ task.description }}</span>
+        <button (click)="viewTask(task)">View</button>
+        <button (click)="editTask(task)">Edit</button>
+        <button (click)="deleteTask(task.id)">Delete</button>
+      </ng-template>
+    </li>
+  </ul>
+</div>

@@ -1,0 +1,92 @@
+/* General container styles */
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 20px;
+  text-align: center;
+  background-color: #fffacb;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Title styling */
+h1 {
+  font-family: 'Arial', sans-serif;
+  color: #2c2d50;
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+/* Input field styling */
+input {
+  padding: 10px;
+  font-size: 1rem;
+  width: 60%;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  margin-right: 10px;
+}
+
+/* Button styling */
+button {
+  padding: 10px 20px;
+  font-size: 1rem;
+  color: rgb(0, 0, 0);
+  background-color: #e0ce29;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+/* Button hover effect */
+button:hover {
+  background-color: #b9af29;
+}
+
+/* Task list styling */
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Each task styling */
+li {
+  background-color: #f8ed8d;
+  padding: 10px;
+  border-radius: 4px;
+  margin: 5px 0;
+  font-size: 1.1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Edit & Delete buttons styling */
+button {
+  padding: 5px 10px;
+  margin-left: 10px;
+  font-size: 0.9rem;
+}
+
+/* Edit button style */
+button.edit {
+  background-color: #f39c12;
+}
+
+button.edit:hover {
+  background-color: #e67e22;
+}
+
+/* Delete button style */
+button.delete {
+  background-color: #e74c3c;
+}
+
+button.delete:hover {
+  background-color: #c0392b;
+}
+input[type='checkbox'] {
+  height: 20px;
+}
